@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard | Bank Of Patna</title>
+    <link rel="stylesheet" href="/css/styles.css" />
+  </head>
+  <body>
+    <main class="page-shell dashboard-layout">
+      <header class="topbar float-in">
+        <div>
+          <p class="eyebrow">Customer Dashboard</p>
+          <h1 id="bankName">Bank Of Patna</h1>
+          <p id="welcomeText" class="muted">Loading your banking profile...</p>
+        </div>
+
+        <div class="top-actions">
+          <span class="info-pill" id="todayChip">Smart Banking Panel</span>
+          <button id="statementButton" class="secondary-button" type="button">Download Statement</button>
+          <button id="logoutButton" class="danger-button" type="button">Logout</button>
+        </div>
+      </header>
+
+      <div id="dashboardMessage" class="message hidden"></div>
+
+      <section class="hero-panel float-in">
+        <article class="balance-hero">
+          <p class="eyebrow">Available Balance</p>
+          <div id="balanceAmount" class="balance-amount">Rs. 0.00</div>
+
+          <div class="mini-grid">
+            <div class="mini-card">
+              <small>Account Number</small>
+              <strong id="accountNumber">-</strong>
+            </div>
+            <div class="mini-card">
+              <small>IFSC Code</small>
+              <strong id="ifscCode">-</strong>
+            </div>
+            <div class="mini-card">
+              <small>UPI ID</small>
+              <strong id="upiIdText">-</strong>
+            </div>
+            <div class="mini-card">
+              <small>Account Holder</small>
+              <strong id="accountName">-</strong>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-head">
+            <div>
+              <p class="eyebrow">Profile Details</p>
+              <h3>Your Banking Identity</h3>
+            </div>
+          </div>
+
+          <div class="profile-list">
+            <div class="profile-row">
+              <span>Registered Email</span>
+              <strong id="accountEmail">-</strong>
+            </div>
+            <div class="profile-row">
+              <span>Branch</span>
+              <strong id="branchName">-</strong>
+            </div>
+            <div class="profile-row">
+              <span>Support</span>
+              <strong id="supportEmail">-</strong>
+            </div>
+            <div class="profile-row">
+              <span>Last Transaction</span>
+              <strong id="lastTransactionLabel">-</strong>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <section class="summary-grid float-in">
+        <article class="metric-card">
+          <small>Total Credits</small>
+          <strong id="totalCredits">Rs. 0.00</strong>
+          <span class="muted">Deposits and received transfers</span>
+        </article>
+
+        <article class="metric-card">
+          <small>Total Debits</small>
+          <strong id="totalDebits">Rs. 0.00</strong>
+          <span class="muted">Withdrawals, UPI, and transfers</span>
+        </article>
+
+        <article class="metric-card">
+          <small>Total Transactions</small>
+          <strong id="transactionCount">0</strong>
+          <span class="muted">All recorded banking activities</span>
+        </article>
+
+        <article class="metric-card">
+          <small>Transfer Received</small>
+          <strong id="receivedTransfers">Rs. 0.00</strong>
+          <span class="muted">Incoming internal transfers</span>
+        </article>
+      </section>
+
+      <section class="action-grid float-in">
+        <article class="card">
+          <div class="card-head">
+            <div>
+              <p class="eyebrow">Cash In</p>
+              <h3>Deposit Money</h3>
+            </div>
+          </div>
+
+          <form id="depositForm" class="stack-form">
+            <label class="field" for="depositAmount">
+              <span>Amount (INR)</span>
+              <input id="depositAmount" name="amount" type="number" min="1" step="0.01" />
+            </label>
+            <label class="field" for="depositNote">
+              <span>Remark</span>
+              <input id="depositNote" name="note" type="text" placeholder="Cash deposit" />
+            </label>
+            <button id="depositButton" class="primary-button" type="submit">Deposit</button>
+          </form>
+        </article>
+
+        <article class="card">
+          <div class="card-head">
+            <div>
+              <p class="eyebrow">Cash Out</p>
+              <h3>Withdraw Money</h3>
+            </div>
+          </div>
+
+          <form id="withdrawForm" class="stack-form">
+            <label class="field" for="withdrawAmount">
+              <span>Amount (INR)</span>
+              <input id="withdrawAmount" name="amount" type="number" min="1" step="0.01" />
+            </label>
+            <label class="field" for="withdrawNote">
+              <span>Remark</span>
+              <input id="withdrawNote" name="note" type="text" placeholder="ATM withdrawal" />
+            </label>
+            <button id="withdrawButton" class="secondary-button" type="submit">Withdraw</button>
+          </form>
+        </article>
+
+        <article class="card">
+          <div class="card-head">
+            <div>
+              <p class="eyebrow">Bank Transfer</p>
+              <h3>Transfer To User</h3>
+            </div>
+          </div>
+
+          <form id="transferForm" class="stack-form">
+            <label class="field" for="transferRecipient">
+              <span>Recipient Username, Email, or Account Number</span>
+              <input id="transferRecipient" name="recipient" type="text" placeholder="Example: student_1" />
+            </label>
+            <label class="field" for="transferAmount">
+              <span>Amount (INR)</span>
+              <input id="transferAmount" name="amount" type="number" min="1" step="0.01" />
+            </label>
+            <label class="field" for="transferNote">
+              <span>Remark</span>
+              <input id="transferNote" name="note" type="text" placeholder="Transfer remark" />
+            </label>
+            <button id="transferButton" class="accent-button" type="submit">Transfer Funds</button>
+          </form>
+        </article>
+
+        <article class="card">
+          <div class="card-head">
+            <div>
+              <p class="eyebrow">UPI Facility</p>
+              <h3>Send UPI Payment</h3>
+            </div>
+          </div>
+
+          <form id="upiForm" class="stack-form">
+            <label class="field" for="upiReceiver">
+              <span>Receiver UPI ID</span>
+              <input id="upiReceiver" name="upiId" type="text" placeholder="example@upi" />
+            </label>
+            <label class="field" for="upiAmount">
+              <span>Amount (INR)</span>
+              <input id="upiAmount" name="amount" type="number" min="1" step="0.01" />
+            </label>
+            <label class="field" for="upiNote">
+              <span>Remark</span>
+              <input id="upiNote" name="note" type="text" placeholder="UPI transfer note" />
+            </label>
+            <button id="upiButton" class="primary-button" type="submit">Send via UPI</button>
+          </form>
+        </article>
+      </section>
+
+      <section class="profile-grid float-in">
+        <article class="card">
+          <div class="card-head">
+            <div>
+              <p class="eyebrow">Quick Insights</p>
+              <h3>Account Summary</h3>
+            </div>
+          </div>
+          <div class="profile-list">
+            <div class="profile-row">
+              <span>Total Deposits</span>
+              <strong id="totalDeposits">Rs. 0.00</strong>
+            </div>
+            <div class="profile-row">
+              <span>Total Withdrawals</span>
+              <strong id="totalWithdrawals">Rs. 0.00</strong>
+            </div>
+            <div class="profile-row">
+              <span>UPI Spending</span>
+              <strong id="totalUpiTransfers">Rs. 0.00</strong>
+            </div>
+            <div class="profile-row">
+              <span>Transfer Sent</span>
+              <strong id="totalTransferSent">Rs. 0.00</strong>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-head">
+            <div>
+              <p class="eyebrow">Statement Tools</p>
+              <h3>Transaction Controls</h3>
+            </div>
+          </div>
+
+          <div class="stack-form">
+            <label class="field" for="transactionSearch">
+              <span>Search in History</span>
+              <input id="transactionSearch" type="text" placeholder="Search type, note, counterparty, reference" />
+            </label>
+            <label class="field" for="transactionTypeFilter">
+              <span>Filter by Type</span>
+              <select id="transactionTypeFilter">
+                <option value="All">All Transactions</option>
+                <option value="Deposit">Deposit</option>
+                <option value="Withdraw">Withdraw</option>
+                <option value="UPI Transfer">UPI Transfer</option>
+                <option value="Bank Transfer">Bank Transfer</option>
+                <option value="Transfer Credit">Transfer Credit</option>
+              </select>
+            </label>
+            <div class="button-row">
+              <button id="exportFilteredButton" class="secondary-button" type="button">Export Filtered CSV</button>
+              <button id="resetFiltersButton" class="accent-button" type="button">Reset Filters</button>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <section class="table-card float-in">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Account Ledger</p>
+            <h2>Transaction History</h2>
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Type</th>
+                <th>Remark</th>
+                <th>Counterparty</th>
+                <th>Amount</th>
+                <th>Balance After</th>
+                <th>Reference</th>
+                <th>Date</th>
+              </tr>
+            </thead>
+            <tbody id="historyTableBody">
+              <tr class="empty-row">
+                <td colspan="7">Loading transactions...</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+
+    <script src="/js/common.js"></script>
+    <script src="/js/dashboard.js"></script>
+  </body>
+</html>

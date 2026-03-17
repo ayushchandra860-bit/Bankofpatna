@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Register | Bank Of Patna</title>
+    <link rel="stylesheet" href="/css/styles.css" />
+  </head>
+  <body>
+    <main class="page-shell auth-layout">
+      <section class="brand-panel float-in">
+        <p class="eyebrow">Open New Account</p>
+        <h1>Create Your Banking Profile</h1>
+        <p class="muted">
+          Create a user account to receive a bank account number, IFSC code, and UPI ID instantly.
+        </p>
+
+        <div class="info-list">
+          <div class="info-item">
+            <strong>Auto Generated Account Details</strong>
+            Every new user gets a unique account number and UPI ID.
+          </div>
+          <div class="info-item">
+            <strong>Indian Rupees Based System</strong>
+            All transactions are stored and displayed in INR.
+          </div>
+          <div class="info-item">
+            <strong>Instant Access</strong>
+            After successful registration you are logged in automatically.
+          </div>
+        </div>
+      </section>
+
+      <section class="form-panel float-in">
+        <p class="eyebrow">Register</p>
+        <h2>Create Account</h2>
+        <p class="muted">Use simple details to start your Bank Of Patna account.</p>
+
+        <div id="registerMessage" class="message hidden"></div>
+
+        <form id="registerForm" class="stack-form">
+          <label class="field" for="name">
+            <span>Username</span>
+            <input id="name" type="text" placeholder="Example: ayush_01" />
+          </label>
+          <p class="helper-text">Use 3 to 20 characters with letters, numbers, or underscore.</p>
+
+          <label class="field" for="email">
+            <span>Email</span>
+            <input id="email" type="email" placeholder="Enter email address" />
+          </label>
+
+          <label class="field" for="password">
+            <span>Password</span>
+            <input id="password" type="password" placeholder="Minimum 6 characters" />
+          </label>
+
+          <label class="field" for="confirmPassword">
+            <span>Confirm Password</span>
+            <input id="confirmPassword" type="password" placeholder="Re-enter password" />
+          </label>
+
+          <button id="registerButton" class="primary-button wide-button" type="submit">Register</button>
+        </form>
+
+        <div class="link-row">
+          <a href="/login">Already have an account?</a>
+          <a href="/forgot-password">Reset forgotten password</a>
+        </div>
+      </section>
+    </main>
+
+    <script src="/js/common.js"></script>
+    <script src="/js/register.js"></script>
+  </body>
+</html>

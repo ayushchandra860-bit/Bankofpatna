@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login | Bank Of Patna</title>
+    <link rel="stylesheet" href="/css/styles.css" />
+  </head>
+  <body>
+    <main class="page-shell auth-layout">
+      <section class="brand-panel float-in">
+        <p class="eyebrow">Smart Banking Experience</p>
+        <h1>Bank Of Patna</h1>
+        <p class="muted">
+          Smooth banking UI with colorful AI-style bank visuals, secure sessions, transaction
+          management, UPI, fund transfer, and admin controls.
+        </p>
+
+        <div class="feature-list">
+          <div class="feature-item">
+            <strong>Dynamic Banking Backgrounds</strong>
+            Colorful bank scenes rotate automatically to make the project feel modern and alive.
+          </div>
+          <div class="feature-item">
+            <strong>Student Friendly Dashboard</strong>
+            Deposit, withdraw, UPI, transfer, export statement, and filter transactions easily.
+          </div>
+          <div class="feature-item">
+            <strong>Admin Monitoring</strong>
+            View every user, every balance, and every transaction from the admin panel.
+          </div>
+        </div>
+
+        <div class="demo-box">
+          <h3>Demo Admin Access</h3>
+          <p><strong>Username:</strong> admin</p>
+          <p><strong>Password:</strong> Admin@123</p>
+        </div>
+      </section>
+
+      <section class="form-panel float-in">
+        <p class="eyebrow">Secure Login</p>
+        <h2>Welcome Back</h2>
+        <p class="muted">Login using your username or email to continue.</p>
+
+        <div id="loginMessage" class="message hidden"></div>
+
+        <form id="loginForm" class="stack-form">
+          <label class="field" for="identifier">
+            <span>Username or Email</span>
+            <input id="identifier" type="text" placeholder="Enter username or email" />
+          </label>
+
+          <label class="field" for="password">
+            <span>Password</span>
+            <input id="password" type="password" placeholder="Enter password" />
+          </label>
+
+          <button id="loginButton" class="primary-button wide-button" type="submit">Login</button>
+        </form>
+
+        <div class="link-row">
+          <a href="/register">Create new account</a>
+          <a href="/forgot-password">Forget password?</a>
+        </div>
+      </section>
+    </main>
+
+    <script src="/js/common.js"></script>
+    <script src="/js/login.js"></script>
+  </body>
+</html>

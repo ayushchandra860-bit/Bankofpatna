@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Admin Panel | Bank Of Patna</title>
+    <link rel="stylesheet" href="/css/styles.css" />
+  </head>
+  <body>
+    <main class="page-shell dashboard-layout">
+      <header class="topbar float-in">
+        <div>
+          <p class="eyebrow">Admin Control Room</p>
+          <h1>Bank Of Patna Admin Panel</h1>
+          <p id="adminWelcome" class="muted">Loading admin controls...</p>
+        </div>
+
+        <div class="top-actions">
+          <button id="exportAdminButton" class="secondary-button" type="button">Export Transactions CSV</button>
+          <button id="logoutButton" class="danger-button" type="button">Logout</button>
+        </div>
+      </header>
+
+      <div id="adminMessage" class="message hidden"></div>
+
+      <section class="summary-grid float-in">
+        <article class="metric-card">
+          <small>Total Users</small>
+          <strong id="totalUsers">0</strong>
+          <span class="muted">All registered accounts</span>
+        </article>
+        <article class="metric-card">
+          <small>Total Balance</small>
+          <strong id="totalBalance">Rs. 0.00</strong>
+          <span class="muted">Combined balance in bank</span>
+        </article>
+        <article class="metric-card">
+          <small>Total Transactions</small>
+          <strong id="totalTransactions">0</strong>
+          <span class="muted">All transaction records</span>
+        </article>
+        <article class="metric-card">
+          <small>Total Deposits</small>
+          <strong id="totalDeposits">Rs. 0.00</strong>
+          <span class="muted">All deposits value</span>
+        </article>
+      </section>
+
+      <section class="summary-grid float-in">
+        <article class="metric-card">
+          <small>Total Withdrawals</small>
+          <strong id="totalWithdrawals">Rs. 0.00</strong>
+          <span class="muted">Cash out amount</span>
+        </article>
+        <article class="metric-card">
+          <small>UPI Transfers</small>
+          <strong id="totalUpiTransfers">Rs. 0.00</strong>
+          <span class="muted">UPI transaction amount</span>
+        </article>
+        <article class="metric-card">
+          <small>Bank Transfers</small>
+          <strong id="totalBankTransfers">Rs. 0.00</strong>
+          <span class="muted">Internal transfer amount</span>
+        </article>
+        <article class="metric-card">
+          <small>Total Admins</small>
+          <strong id="totalAdmins">0</strong>
+          <span class="muted">Admin accounts available</span>
+        </article>
+      </section>
+
+      <section class="table-card float-in">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">User Directory</p>
+            <h2>All Users</h2>
+          </div>
+          <div class="history-tools">
+            <input id="userSearch" type="text" placeholder="Search username, email, or account number" />
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Username</th>
+                <th>Email</th>
+                <th>Account Number</th>
+                <th>UPI ID</th>
+                <th>Role</th>
+                <th>Balance</th>
+              </tr>
+            </thead>
+            <tbody id="usersTableBody">
+              <tr class="empty-row">
+                <td colspan="6">Loading users...</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="table-card float-in">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Audit Trail</p>
+            <h2>All Transactions</h2>
+          </div>
+          <div class="history-tools">
+            <input id="transactionSearch" type="text" placeholder="Search user, reference, type, or note" />
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>User</th>
+                <th>Email</th>
+                <th>Type</th>
+                <th>Counterparty</th>
+                <th>Amount</th>
+                <th>Balance After</th>
+                <th>Reference</th>
+                <th>Date</th>
+              </tr>
+            </thead>
+            <tbody id="transactionsTableBody">
+              <tr class="empty-row">
+                <td colspan="8">Loading transactions...</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+
+    <script src="/js/common.js"></script>
+    <script src="/js/admin.js"></script>
+  </body>
+</html>

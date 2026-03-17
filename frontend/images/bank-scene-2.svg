@@ -1,0 +1,37 @@
+<svg width="1600" height="900" viewBox="0 0 1600 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="skyTwo" x1="0" y1="0" x2="1600" y2="900" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7C3AED"/>
+      <stop offset="0.48" stop-color="#EC4899"/>
+      <stop offset="1" stop-color="#F97316"/>
+    </linearGradient>
+    <linearGradient id="tower" x1="690" y1="80" x2="1000" y2="720" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FDF2F8"/>
+      <stop offset="1" stop-color="#E0F2FE" stop-opacity="0.7"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#skyTwo)"/>
+  <circle cx="240" cy="170" r="140" fill="#FBCFE8" fill-opacity="0.7"/>
+  <path d="M0 740C158 660 323 630 496 654C654 676 799 743 958 736C1139 727 1245 624 1402 617C1497 613 1556 631 1600 647V900H0V740Z" fill="#FED7AA" fill-opacity="0.52"/>
+  <path d="M0 785C178 748 299 794 443 822C652 862 813 838 979 780C1129 728 1311 705 1600 760V900H0V785Z" fill="#581C87" fill-opacity="0.34"/>
+  <rect x="630" y="120" width="340" height="520" rx="46" fill="url(#tower)" stroke="white" stroke-opacity="0.5" stroke-width="4"/>
+  <rect x="690" y="182" width="220" height="66" rx="24" fill="#0F172A" fill-opacity="0.22"/>
+  <text x="800" y="225" text-anchor="middle" fill="#F8FAFC" font-family="Verdana" font-size="30" font-weight="700">DIGITAL BANK</text>
+  <g opacity="0.82">
+    <rect x="690" y="288" width="72" height="72" rx="18" fill="#2563EB"/>
+    <rect x="784" y="288" width="32" height="72" rx="16" fill="white" fill-opacity="0.88"/>
+    <rect x="838" y="288" width="72" height="72" rx="18" fill="#14B8A6"/>
+    <rect x="690" y="384" width="220" height="24" rx="12" fill="white" fill-opacity="0.68"/>
+    <rect x="690" y="430" width="220" height="24" rx="12" fill="white" fill-opacity="0.58"/>
+    <rect x="690" y="476" width="220" height="24" rx="12" fill="white" fill-opacity="0.48"/>
+  </g>
+  <rect x="550" y="646" width="500" height="32" rx="16" fill="#FEF3C7" fill-opacity="0.74"/>
+  <rect x="600" y="690" width="400" height="20" rx="10" fill="#FEF3C7" fill-opacity="0.48"/>
+  <circle cx="1140" cy="250" r="92" fill="#93C5FD" fill-opacity="0.18"/>
+  <circle cx="1176" cy="250" r="44" stroke="white" stroke-width="14" stroke-opacity="0.68"/>
+  <path d="M1176 214V286M1147 233C1160 221 1172 217 1188 219C1211 221 1220 237 1219 249C1218 267 1200 272 1180 277C1164 281 1148 286 1144 300C1140 314 1148 330 1170 334C1186 337 1201 332 1214 322" stroke="white" stroke-width="10" stroke-linecap="round" stroke-opacity="0.75"/>
+  <circle cx="440" cy="300" r="20" fill="white" fill-opacity="0.65"/>
+  <circle cx="493" cy="300" r="20" fill="white" fill-opacity="0.45"/>
+  <circle cx="546" cy="300" r="20" fill="white" fill-opacity="0.35"/>
+  <path d="M360 330C403 266 503 250 590 296" stroke="white" stroke-width="10" stroke-linecap="round" stroke-opacity="0.34"/>
+</svg>

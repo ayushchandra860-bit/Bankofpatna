@@ -1,0 +1,23 @@
+{
+  "name": "bank-of-patna-system",
+  "version": "2.0.0",
+  "description": "Bank Of Patna full-stack banking transaction management system",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "banking",
+    "express",
+    "sqlite",
+    "college-project"
+  ],
+  "author": "",
+  "license": "ISC",
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}

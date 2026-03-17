@@ -1,0 +1,33 @@
+<svg width="1600" height="900" viewBox="0 0 1600 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="skyThree" x1="0" y1="0" x2="1600" y2="900" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0F766E"/>
+      <stop offset="0.5" stop-color="#06B6D4"/>
+      <stop offset="1" stop-color="#FACC15"/>
+    </linearGradient>
+    <linearGradient id="hall" x1="430" y1="210" x2="1130" y2="690" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ECFEFF" stop-opacity="0.96"/>
+      <stop offset="1" stop-color="#E0F2FE" stop-opacity="0.72"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#skyThree)"/>
+  <path d="M0 650C177 616 328 636 493 689C666 744 812 776 1005 734C1178 697 1343 604 1600 612V900H0V650Z" fill="#99F6E4" fill-opacity="0.45"/>
+  <path d="M0 740C196 713 354 736 518 790C674 842 865 844 1043 805C1233 763 1419 718 1600 738V900H0V740Z" fill="#0F172A" fill-opacity="0.28"/>
+  <rect x="420" y="250" width="760" height="330" rx="28" fill="url(#hall)" stroke="white" stroke-opacity="0.46" stroke-width="4"/>
+  <path d="M390 280L800 130L1210 280" stroke="#FEF3C7" stroke-width="26" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.8"/>
+  <path d="M500 305H1100" stroke="#0F172A" stroke-width="22" stroke-linecap="round" stroke-opacity="0.18"/>
+  <text x="800" y="330" text-anchor="middle" fill="#134E4A" font-family="Verdana" font-size="34" font-weight="700">SMART BANKING HUB</text>
+  <rect x="530" y="360" width="90" height="150" rx="18" fill="#14B8A6" fill-opacity="0.78"/>
+  <rect x="670" y="360" width="90" height="150" rx="18" fill="#0EA5E9" fill-opacity="0.78"/>
+  <rect x="810" y="360" width="90" height="150" rx="18" fill="#6366F1" fill-opacity="0.76"/>
+  <rect x="950" y="360" width="90" height="150" rx="18" fill="#F59E0B" fill-opacity="0.76"/>
+  <rect x="563" y="400" width="24" height="90" rx="8" fill="white" fill-opacity="0.9"/>
+  <rect x="703" y="400" width="24" height="90" rx="8" fill="white" fill-opacity="0.9"/>
+  <rect x="843" y="400" width="24" height="90" rx="8" fill="white" fill-opacity="0.9"/>
+  <rect x="983" y="400" width="24" height="90" rx="8" fill="white" fill-opacity="0.9"/>
+  <circle cx="230" cy="245" r="110" fill="#DCFCE7" fill-opacity="0.24"/>
+  <circle cx="1340" cy="210" r="126" fill="#FDE68A" fill-opacity="0.34"/>
+  <path d="M1338 155C1307 155 1280 181 1280 214C1280 268 1337 301 1337 301C1337 301 1396 269 1396 214C1396 181 1369 155 1338 155Z" fill="white" fill-opacity="0.45"/>
+  <path d="M1290 650C1358 628 1427 628 1494 650" stroke="white" stroke-width="10" stroke-linecap="round" stroke-opacity="0.42"/>
+  <path d="M106 652C170 628 238 626 304 646" stroke="white" stroke-width="10" stroke-linecap="round" stroke-opacity="0.32"/>
+</svg>
